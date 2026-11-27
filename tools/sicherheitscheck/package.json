@@ -1,0 +1,17 @@
+{
+  "name": "techsaar-sicherheitscheck",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Website-Kurzcheck: Domain rein, einseitiges PDF raus.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}

@@ -13,3 +13,6 @@ __pycache__/
 
 # Rohmaterial der Demos (Videos, Keyframes) - nur lokal, nicht deployen
 bowl-demo/assets/
+
+# Website-Kurzcheck: erzeugte Berichte bleiben lokal
+tools/sicherheitscheck/ausgabe/

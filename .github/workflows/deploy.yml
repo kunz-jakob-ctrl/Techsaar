@@ -44,6 +44,7 @@ jobs:
             --exclude='*.md' \
             --exclude='_deploy_eckstueck' \
             --exclude='eckstueck-demo' \
+            --exclude='tools' \
             ./ ./_deploy/
 
           # Eckstueck liegt seit 11.08.2026 unter eigener Domain. Unter der
