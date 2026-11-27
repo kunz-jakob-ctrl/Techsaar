@@ -314,8 +314,8 @@ git commit -m "feat(sicherheitscheck): Hilfsfunktionen für Domain, Datum, Zielo
   },
   "header": {
     "titel": "Schutz-Einstellungen des Servers",
-    "gruen": "{anzahl} von 5 üblichen Schutz-Einstellungen sind gesetzt.",
-    "gelb": "{anzahl} von 5 üblichen Schutz-Einstellungen sind gesetzt. Die fehlenden lassen sich ohne Umbau der Seite nachrüsten.",
+    "gruen": "{anzahl} von 5 üblichen Schutz-Einstellungen aktiv.",
+    "gelb": "{anzahl} von 5 üblichen Schutz-Einstellungen aktiv. Die fehlenden lassen sich ohne Umbau der Seite nachrüsten.",
     "grau": "Die Schutz-Einstellungen des Servers ließen sich nicht prüfen."
   },
   "mail": {
