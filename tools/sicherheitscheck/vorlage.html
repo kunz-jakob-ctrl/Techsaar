@@ -16,7 +16,7 @@ body {
 /* Genau eine A4-Seite. overflow:hidden macht einen Überlauf messbar
    (scrollHeight > clientHeight), lib/pdf.mjs prüft das vor dem Druck. */
 .seite {
-  width: 210mm; height: 297mm; padding: 15mm 17mm 11mm;
+  width: 210mm; height: 297mm; padding: 13mm 17mm 9mm;
   display: flex; flex-direction: column; overflow: hidden;
 }
 .seite > * { flex-shrink: 0; }
@@ -26,19 +26,19 @@ body {
 .marke svg { width: 8mm; height: 8mm; color: #1A1A22; }
 .art { font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 9pt; letter-spacing: .08em; text-transform: uppercase; color: #6B6B76; }
 
-h1 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 23pt; line-height: 1.12; margin: 9mm 0 0; overflow-wrap: anywhere; }
+h1 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20pt; line-height: 1.12; margin: 6.5mm 0 0; overflow-wrap: anywhere; }
 .betrieb { font-size: 11pt; color: #1A1A22; margin: 1.5mm 0 0; }
 .meta { color: #6B6B76; margin: 1.5mm 0 0; }
-.einleitung { margin: 6mm 0 0; max-width: 150mm; }
+.einleitung { margin: 4mm 0 0; }
 
-table { width: 100%; border-collapse: collapse; margin: 6mm 0 0; }
+table { width: 100%; border-collapse: collapse; margin: 4mm 0 0; }
 tr { border-top: 0.3mm solid #E6E3DC; }
 tr:last-child { border-bottom: 0.3mm solid #E6E3DC; }
-td { padding: 2.7mm 0; vertical-align: top; }
+td { padding: 1.8mm 0; vertical-align: top; }
 td.ampel { width: 41mm; padding-right: 4mm; font-weight: 600; font-size: 8.6pt; white-space: nowrap; }
 .punkt { display: inline-block; width: 3.4mm; height: 3.4mm; border-radius: 50%; margin-right: 2mm; vertical-align: -0.5mm; }
 td strong { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10.4pt; }
-td p { margin: 0.6mm 0 0; color: #3A3A44; overflow-wrap: anywhere; }
+td p { margin: 0.3mm 0 0; color: #3A3A44; overflow-wrap: anywhere; }
 
 /* Ampelfarben: bewusst kräftiger als die Pastelltöne der Marke, damit sie
    auch auf einem Bürodrucker unterscheidbar bleiben. */
@@ -49,14 +49,14 @@ td p { margin: 0.6mm 0 0; color: #3A3A44; overflow-wrap: anywhere; }
 
 .abschluss {
   margin-top: auto; display: flex; gap: 8mm; align-items: center;
-  border: 0.4mm solid #8B7CF6; border-radius: 3mm; padding: 5mm 6mm;
+  border: 0.4mm solid #8B7CF6; border-radius: 3mm; padding: 4mm 6mm;
 }
 .abschluss h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 12.5pt; margin: 0 0 1.5mm; }
 .abschluss p { margin: 0; }
-.abschluss .kontakt { margin-top: 2.5mm; font-weight: 600; }
+.abschluss .kontakt { margin-top: 2mm; font-weight: 600; }
 .abschluss img { width: 24mm; height: 24mm; flex: none; }
 .abschluss .text { flex: 1; }
-.fuss { margin-top: 4mm; font-size: 7.6pt; color: #6B6B76; }
+.fuss { margin-top: 3mm; font-size: 7.6pt; color: #6B6B76; }
 </style>
 </head>
 <body>
