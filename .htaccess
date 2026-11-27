@@ -21,4 +21,25 @@ RewriteRule ^ https://tech-saar.de%{REQUEST_URI} [R=301,L]
   <FilesMatch "\.(jpg|jpeg|png|webp|svg|ico|woff2|woff|css|js)$">
     Header set Cache-Control "public, max-age=31536000"
   </FilesMatch>
+
+  # Sicherheits-Header. Gelten fuer tech-saar.de und alle Demos darunter.
+  # "always" sorgt dafuer, dass sie auch auf Fehlerseiten (404) mitkommen.
+  #
+  # HSTS: Browser merken sich, diese Domain nur noch per HTTPS aufzurufen.
+  # Bewusst erst 1 Tag (86400 s) als Probelauf und ohne Subdomains. Wenn nach
+  # dem Deploy alles laeuft, auf 31536000 (1 Jahr) erhoehen.
+  Header always set Strict-Transport-Security "max-age=86400"
+  # Browser sollen Dateitypen nicht raten (kein Skript aus einer "Bilddatei").
+  Header always set X-Content-Type-Options "nosniff"
+  # Fremde Seiten duerfen unsere Seiten nicht in einen Rahmen laden.
+  Header always set X-Frame-Options "SAMEORIGIN"
+  # An fremde Seiten nur die Domain weitergeben, nicht die volle Adresse.
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  # Keine Seite braucht Kamera, Mikrofon, Standort, Bezahl-API oder USB.
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  # Schlanke CSP: bewusst OHNE Skript- und Style-Regeln, weil Startseite und
+  # Demos Inline-Skripte und Inline-Styles nutzen. form-action erlaubt das
+  # Kontaktformular (Web3Forms). Ausgehende Rahmen (Google Maps in den Demos)
+  # sind davon nicht betroffen.
+  Header always set Content-Security-Policy "upgrade-insecure-requests; frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com"
 </IfModule>
