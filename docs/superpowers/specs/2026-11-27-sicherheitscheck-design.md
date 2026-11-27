@@ -96,7 +96,7 @@ A4 hoch, genau eine Seite:
 - **Tabelle:** acht Zeilen mit Ampelpunkt, Titel und dem Satz zum Zustand. Die Ampel
   trägt zusätzlich ein Wort („in Ordnung“, „verbesserbar“, „dringend“, „nicht
   feststellbar“), damit der Ausdruck auch in Schwarzweiß lesbar ist.
-- **Abschluss:** Gesprächsangebot ohne Preis, Jakob und Leon, Telefon, E-Mail, QR-Code zu tech-saar.de
+- **Abschluss:** Gesprächsangebot ohne Preis, Jakob und Leon, E-Mail, QR-Code zu tech-saar.de (keine Telefonnummer, wie auf der Website)
 - **Fußzeile:** „Momentaufnahme des öffentlich Sichtbaren vom TT.MM.JJJJ, keine
   vollständige Sicherheitsprüfung.“
 

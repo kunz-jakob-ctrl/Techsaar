@@ -908,7 +908,7 @@ td p { margin: 0.3mm 0 0; color: #3A3A44; overflow-wrap: anywhere; }
     <div class="text">
       <h2>Sollen wir das gemeinsam durchgehen?</h2>
       <p>Die meisten dieser Punkte lassen sich in kurzer Zeit beheben. Wir erklären Ihnen gern in einem Gespräch, was für Ihren Betrieb wirklich wichtig ist und was warten kann.</p>
-      <p class="kontakt">Jakob Kunz &amp; Leon Thies · 0157 71232099 · info@tech-saar.de · tech-saar.de</p>
+      <p class="kontakt">Jakob Kunz &amp; Leon Thies · info@tech-saar.de · tech-saar.de</p>
     </div>
     <img src="{{QR}}" alt="QR-Code zu tech-saar.de">
   </div>
