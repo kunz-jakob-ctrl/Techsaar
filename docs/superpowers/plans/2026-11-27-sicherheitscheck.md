@@ -123,7 +123,7 @@ test('normalisiereDomain: entfernt Protokoll, Pfad und Großschreibung', () => {
 });
 
 test('normalisiereDomain: Umlaut-Domain wird zu Punycode', () => {
-  assert.equal(normalisiereDomain('bäckerei-müller.de'), 'xn--bckerei-mller-7hb1s.de');
+  assert.equal(normalisiereDomain('münchen.de'), 'xn--mnchen-3ya.de');
 });
 
 test('normalisiereDomain: lehnt Leeres, IP-Adressen und Unsinn ab', () => {
