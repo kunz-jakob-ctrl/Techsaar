@@ -1,0 +1,58 @@
+{
+  "verbindung": {
+    "titel": "Verschlüsselte Verbindung",
+    "gruen": "Ihre Website ist nur verschlüsselt erreichbar. Besucher landen automatisch auf der sicheren Adresse.",
+    "gelb": "Ihre Website ist verschlüsselt erreichbar, leitet Besucher der unverschlüsselten Adresse aber nicht automatisch um.",
+    "rot": "Ihre Website ist nicht verschlüsselt erreichbar. Browser zeigen Besuchern dafür eine Warnung an.",
+    "grau": "Die Verbindung ließ sich von außen nicht prüfen."
+  },
+  "zertifikat": {
+    "titel": "Sicherheitszertifikat",
+    "gruen": "Das Zertifikat ist gültig, noch {tage} Tage.",
+    "gelb": "Das Zertifikat läuft in {tage} Tagen ab. Wird es nicht erneuert, zeigen Browser eine Warnung.",
+    "rot": "Das Zertifikat ist abgelaufen oder passt nicht zu Ihrer Adresse. Browser warnen Besucher vor der Seite.",
+    "grau": "Das Zertifikat ließ sich von außen nicht prüfen."
+  },
+  "alteTls": {
+    "titel": "Veraltete Verschlüsselung",
+    "gruen": "Der Server lehnt veraltete Verschlüsselungsverfahren ab.",
+    "gelb": "Der Server nimmt noch veraltete Verschlüsselungsverfahren an, die als unsicher gelten.",
+    "grau": "Ob der Server veraltete Verschlüsselungsverfahren annimmt, ließ sich nicht prüfen."
+  },
+  "header": {
+    "titel": "Schutz-Einstellungen des Servers",
+    "gruen": "{anzahl} von 5 üblichen Schutz-Einstellungen sind gesetzt.",
+    "gelb": "{anzahl} von 5 üblichen Schutz-Einstellungen sind gesetzt. Die fehlenden lassen sich ohne Umbau der Seite nachrüsten.",
+    "grau": "Die Schutz-Einstellungen des Servers ließen sich nicht prüfen."
+  },
+  "mail": {
+    "titel": "Schutz vor gefälschten E-Mails",
+    "gruen": "Ihre Domain ist dagegen geschützt, dass Fremde E-Mails in Ihrem Namen verschicken.",
+    "gelb": "Ihre Domain ist nur teilweise dagegen geschützt, dass Fremde E-Mails in Ihrem Namen verschicken.",
+    "rot": "Ihre Domain ist nicht dagegen geschützt, dass Fremde E-Mails in Ihrem Namen verschicken.",
+    "grau": "Der E-Mail-Schutz ließ sich von außen nicht prüfen.",
+    "keinMx": "Über diese Domain werden keine E-Mails empfangen.",
+    "dkimPlus": " Ausgehende E-Mails werden digital signiert."
+  },
+  "cookies": {
+    "titel": "Cookies beim ersten Aufruf",
+    "gruen": "Beim Aufruf der Startseite werden keine Cookies gesetzt.",
+    "gelb": "Beim Aufruf der Startseite werden bereits Cookies gesetzt (Anzahl: {anzahl}), bevor ein Besucher zustimmen kann.",
+    "grau": "Ob die Startseite Cookies setzt, ließ sich nicht prüfen."
+  },
+  "fremd": {
+    "titel": "Einbindungen von Fremdanbietern",
+    "gruen": "Die Startseite lädt alle Inhalte vom eigenen Server.",
+    "gelb": "Beim Aufruf werden Daten an Fremdanbieter übertragen ({gruppen}), darunter {anbieter}.",
+    "grau": "Ob die Startseite Inhalte von Fremdanbietern lädt, ließ sich nicht prüfen."
+  },
+  "software": {
+    "titel": "Eingesetzte Software",
+    "gruen": "Von außen ist kein Redaktionssystem erkennbar. Das verkleinert die Angriffsfläche.",
+    "gruenSystem": "Die Seite läuft mit {system}. Die Versionsnummer ist von außen nicht sichtbar.",
+    "gruenAktuell": "Die Seite läuft mit einer aktuellen Version von WordPress.",
+    "gelb": "Die Seite läuft mit {system} und zeigt die Versionsnummer ({version}) öffentlich. Das erleichtert gezielte Angriffe.",
+    "rot": "Die Seite läuft mit einer veralteten WordPress-Version ({version}). Für alte Versionen sind Sicherheitslücken öffentlich bekannt.",
+    "grau": "Die eingesetzte Software ließ sich nicht prüfen."
+  }
+}
