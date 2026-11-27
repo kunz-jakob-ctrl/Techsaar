@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Website-Kurzcheck {{DOMAIN}}</title>
+<style>
+{{SCHRIFTEN}}
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; }
+body {
+  font-family: 'Inter', Helvetica, Arial, sans-serif;
+  font-size: 9.6pt; line-height: 1.42; color: #1A1A22;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+/* Genau eine A4-Seite. overflow:hidden macht einen Überlauf messbar
+   (scrollHeight > clientHeight), lib/pdf.mjs prüft das vor dem Druck. */
+.seite {
+  width: 210mm; height: 297mm; padding: 15mm 17mm 11mm;
+  display: flex; flex-direction: column; overflow: hidden;
+}
+.seite > * { flex-shrink: 0; }
+
+.kopf { display: flex; align-items: center; justify-content: space-between; }
+.marke { display: flex; align-items: center; gap: 2.5mm; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13pt; }
+.marke svg { width: 8mm; height: 8mm; color: #1A1A22; }
+.art { font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 9pt; letter-spacing: .08em; text-transform: uppercase; color: #6B6B76; }
+
+h1 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 23pt; line-height: 1.12; margin: 9mm 0 0; overflow-wrap: anywhere; }
+.betrieb { font-size: 11pt; color: #1A1A22; margin: 1.5mm 0 0; }
+.meta { color: #6B6B76; margin: 1.5mm 0 0; }
+.einleitung { margin: 6mm 0 0; max-width: 150mm; }
+
+table { width: 100%; border-collapse: collapse; margin: 6mm 0 0; }
+tr { border-top: 0.3mm solid #E6E3DC; }
+tr:last-child { border-bottom: 0.3mm solid #E6E3DC; }
+td { padding: 2.7mm 0; vertical-align: top; }
+td.ampel { width: 41mm; padding-right: 4mm; font-weight: 600; font-size: 8.6pt; white-space: nowrap; }
+.punkt { display: inline-block; width: 3.4mm; height: 3.4mm; border-radius: 50%; margin-right: 2mm; vertical-align: -0.5mm; }
+td strong { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10.4pt; }
+td p { margin: 0.6mm 0 0; color: #3A3A44; overflow-wrap: anywhere; }
+
+/* Ampelfarben: bewusst kräftiger als die Pastelltöne der Marke, damit sie
+   auch auf einem Bürodrucker unterscheidbar bleiben. */
+.z-gruen .ampel { color: #1E8E5A; } .z-gruen .punkt { background: #1E8E5A; }
+.z-gelb  .ampel { color: #B27A00; } .z-gelb  .punkt { background: #E0A100; }
+.z-rot   .ampel { color: #C6352B; } .z-rot   .punkt { background: #C6352B; }
+.z-grau  .ampel { color: #7A7A85; } .z-grau  .punkt { background: #fff; border: 0.5mm solid #9A9AA5; }
+
+.abschluss {
+  margin-top: auto; display: flex; gap: 8mm; align-items: center;
+  border: 0.4mm solid #8B7CF6; border-radius: 3mm; padding: 5mm 6mm;
+}
+.abschluss h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 12.5pt; margin: 0 0 1.5mm; }
+.abschluss p { margin: 0; }
+.abschluss .kontakt { margin-top: 2.5mm; font-weight: 600; }
+.abschluss img { width: 24mm; height: 24mm; flex: none; }
+.abschluss .text { flex: 1; }
+.fuss { margin-top: 4mm; font-size: 7.6pt; color: #6B6B76; }
+</style>
+</head>
+<body>
+<div class="seite">
+  <div class="kopf">
+    <div class="marke">{{LOGO}}<span>TechSaar</span></div>
+    <div class="art">Website-Kurzcheck</div>
+  </div>
+
+  <h1>{{DOMAIN}}</h1>
+  {{NAME}}
+  <p class="meta">Geprüft am {{DATUM}}</p>
+
+  <p class="einleitung">Wir haben uns angesehen, was jeder Besucher Ihrer Startseite von außen sehen kann: Verschlüsselung, Schutz-Einstellungen, E-Mail-Schutz und eingebundene Dienste. Hier ist das Ergebnis in acht Punkten.</p>
+
+  <table>
+{{ZEILEN}}
+  </table>
+
+  <div class="abschluss">
+    <div class="text">
+      <h2>Sollen wir das gemeinsam durchgehen?</h2>
+      <p>Die meisten dieser Punkte lassen sich in kurzer Zeit beheben. Wir erklären Ihnen gern in einem Gespräch, was für Ihren Betrieb wirklich wichtig ist und was warten kann.</p>
+      <p class="kontakt">Jakob Kunz &amp; Leon Thies · 0157 71232099 · info@tech-saar.de · tech-saar.de</p>
+    </div>
+    <img src="{{QR}}" alt="QR-Code zu tech-saar.de">
+  </div>
+
+  <p class="fuss">Momentaufnahme des öffentlich Sichtbaren vom {{DATUM}}, keine vollständige Sicherheitsprüfung. Geprüft wurde nur die Startseite, ohne Anmeldung und ohne Eingriff in die Seite. TechSaar GbR · Moderne Websites, Apps &amp; KI aus dem Saarland.</p>
+</div>
+</body>
+</html>
