@@ -80,7 +80,15 @@ const CONFIG = {
   // { art:"geschlossen", von:"2026-12-15", bis:"2026-12-27", zu:["2026-12-24","2026-12-27"],
   //   text:"Vom 24. bis 27.12. haben wir geschlossen – frohe Feiertage!" },
   // Abgelaufene Eintraege beim naechsten Pflege-Durchgang loeschen.
-  hinweise: [],
+  // Feiertage 2026/27 (Jakob, 20.12.2026). Zwei Eintraege, weil dazwischen
+  // geoeffnet ist (So 27.12., Mi 30.12.) - ein durchgehendes zu: wuerde dort
+  // faelschlich "Heute geschlossen" anzeigen. Der erste nennt beide Zeitraeume.
+  hinweise: [
+    { art:"geschlossen", von:"2026-12-20", bis:"2026-12-26", zu:["2026-12-24","2026-12-26"],
+      text:"Über die Feiertage zu: Do 24.–Sa 26.12. und Do 31.12.–Fr 1.1. – frohe Feiertage!" },
+    { art:"geschlossen", von:"2026-12-27", bis:"2027-01-01", zu:["2026-12-31","2027-01-01"],
+      text:"Do 31.12. und Fr 1.1. haben wir geschlossen – guten Rutsch!" },
+  ],
   // Galerie "Ein bisschen Vorfreude": zeigt 4 Bilder und rueckt alle 14 Tage
   // (montags) um 4 weiter - Logik in galerie.js. Die Reihenfolge hier legt
   // fest, was zusammen erscheint. Gleiche "gruppe" = aehnliches Motiv, muss
