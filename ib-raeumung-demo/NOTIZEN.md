@@ -9,7 +9,7 @@ Das Repo ist öffentlich, deshalb stehen Preise und interne Absprachen nicht hie
 - Leistungen, Telefonnummern zum Antippen, „zwei, drei, vier, fünf“ Vorher/Nachher-Bilder
 - Gerne als Vorschau, bei der man vorher und nachher vergleichen kann (umgesetzt als Schieberegler)
 - Das Blau aus dem Logo soll bleiben
-- **Keine Namen groß herausstellen**, sondern den Namen der GbR und die Leistungen. Namen stehen deshalb nur klein über den Nummern im Kontaktbereich (Wunsch von Leon, 25.12.2026).
+- **Keine Namen groß herausstellen**, sondern den Namen der GbR und die Leistungen. Namen stehen deshalb nur klein über den beiden Nummern, oben im Startbereich und unten im Kontaktbereich (Wunsch von Leon, 25.12.2026).
 - Kein Angebotsformular nötig, Preise klären sie direkt mit dem Kunden
 - Hintergrund: Das Google-Profil wird oft aufgerufen, aber ohne Website melden sich wenige. Empfehlungen kommen von Banken und Immobilienbewertern.
 - Sie sind Kleinunternehmer (relevant fürs Impressum)
