@@ -84,13 +84,12 @@ ul, ol { padding: 0; list-style: none; }
 }
 .nav a:hover { color: var(--ink); }
 .nav a:hover::after { transform: scaleX(1); }
-.kopf-tel {
-  display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 20px; flex: none;
+.kopf-zurueck {
+  display: inline-flex; align-items: center; height: 46px; padding: 0 18px; flex: none;
   border: 1px solid var(--ink); color: var(--ink); text-decoration: none; white-space: nowrap;
   font: 600 15px/1 var(--sans); font-variant-numeric: lining-nums; transition: background-color .25s, color .25s;
 }
-.kopf-tel svg { width: 16px; height: 16px; }
-.kopf-tel:hover { background: var(--ink); color: #fff; }
+.kopf-zurueck:hover { background: var(--ink); color: #fff; }
 
 /* ---------- Hero ---------- */
 .hero { padding: clamp(24px, 4.5vw, 64px) 0 var(--sec); }
@@ -277,8 +276,11 @@ ul, ol { padding: 0; list-style: none; }
 .platzhalter { padding: 18px 20px; background: #FFF6D6; border-left: 3px solid #C9A227; color: var(--ink); font-size: 15.5px; }
 
 /* ---------- Anpassungen ---------- */
-@media (max-width: 1080px) {
-  .nav { display: none; }
+/* auf schmalen Geräten bleibt nur der Weg zum Kontakt */
+@media (max-width: 800px) {
+  .nav a:not(:last-child) { display: none; }
+  .nav a { padding: 15px 0; font-size: 16px; font-weight: 600; color: var(--ink); }
+  .nav a::after { bottom: 9px; transform: none; }
 }
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; gap: 44px; }
@@ -300,8 +302,6 @@ ul, ol { padding: 0; list-style: none; }
   .marke { gap: 12px; }
   .marke img { height: 46px; }
   .marke span { padding-left: 12px; font-size: 10.5px; }
-  .kopf-tel { width: 46px; padding: 0; justify-content: center; }
-  .kopf-tel span { display: none; }
   .hero-kopf .label { margin-bottom: 22px; }
   .hero-kopf { margin-bottom: 34px; }
   .hero-lead { font-size: 17px; }
@@ -309,6 +309,5 @@ ul, ol { padding: 0; list-style: none; }
   .bildzeile small, .diptychon-text, .nur-gross { display: none; }
   .fuss-inner { flex-direction: column; align-items: flex-start; }
 }
-.kopf-zurueck { width: auto !important; padding: 0 18px !important; }
-@media (max-width: 640px) { .kopf-inner { gap: 12px; } .kopf-zurueck { padding: 0 14px !important; font-size: 14px; } }
+@media (max-width: 640px) { .kopf-inner { gap: 12px; } .kopf-zurueck { padding: 0 14px; font-size: 14px; } }
 @media (max-width: 350px) { .direkt-nr { font-size: 23px; } }
