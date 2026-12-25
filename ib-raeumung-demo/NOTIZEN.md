@@ -9,7 +9,7 @@ Das Repo ist öffentlich, deshalb stehen Preise und interne Absprachen nicht hie
 - Leistungen, Telefonnummern zum Antippen, „zwei, drei, vier, fünf“ Vorher/Nachher-Bilder
 - Gerne als Vorschau, bei der man vorher und nachher vergleichen kann (umgesetzt als Schieberegler)
 - Das Blau aus dem Logo soll bleiben
-- **Keine Namen groß herausstellen**, sondern den Namen der GbR und die Leistungen. Namen stehen deshalb nur im Impressum.
+- **Keine Namen groß herausstellen**, sondern den Namen der GbR und die Leistungen. Namen stehen deshalb nur klein über den Nummern im Kontaktbereich (Wunsch von Leon, 25.12.2026).
 - Kein Angebotsformular nötig, Preise klären sie direkt mit dem Kunden
 - Hintergrund: Das Google-Profil wird oft aufgerufen, aber ohne Website melden sich wenige. Empfehlungen kommen von Banken und Immobilienbewertern.
 - Sie sind Kleinunternehmer (relevant fürs Impressum)
@@ -33,7 +33,7 @@ Das Repo ist öffentlich, deshalb stehen Preise und interne Absprachen nicht hie
 
 ## Was wir noch von I&B brauchen
 
-1. Fürs Impressum: Vor- und Nachname beider Gesellschafter, Anschrift der GbR, Steuernummer
+1. Fürs Impressum: Anschrift der GbR, Steuernummer (Gesellschafter sind Edmond Imeraj und Jonas Bonenberger)
 2. **E-Mail prüfen:** Auf dem Flyer steht `IB.Raeumungsservice@gmail.de`. Gmail-Adressen enden normalerweise auf `@gmail.com`. Bitte nachfragen, sonst kommen Mails nicht an.
 3. Wunschdomain (z. B. ib-raeumungsservice.de)
 4. Optional Link zum Google-Profil, dann kann ein Hinweis auf die Bewertungen rein
