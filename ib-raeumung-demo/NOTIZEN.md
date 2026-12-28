@@ -26,8 +26,8 @@ Das Repo ist öffentlich, deshalb stehen Preise und interne Absprachen nicht hie
 ## Rückmeldung von Jonas (26.12.2026)
 
 - Gefällt, die Bilder passen. Es war ihnen etwas zu schlicht, und das Weiß wirkte kalt.
-- Mehr Logo-Blau gewünscht. Deshalb ist der Startbereich jetzt blau, „Über uns“ hellblau, der Kontakt
-  dunkelblau und das Weiß wärmer. Der Aufbau ist gleich geblieben.
+- Mehr Logo-Blau gewünscht. Deshalb liegt hinter der Überschrift jetzt ein blaues Band, „Über uns“ ist
+  hellblau, der Kontakt dunkelblau und das Weiß wärmer. Ein ganz blauer Startbereich war Leon zu viel.
 
 ## Logo
 
