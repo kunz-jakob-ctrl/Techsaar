@@ -11,7 +11,7 @@ Das Repo ist öffentlich, deshalb stehen Preise und interne Absprachen nicht hie
 - Das Blau aus dem Logo soll bleiben
 - **Keine Namen groß herausstellen**, sondern den Namen der GbR und die Leistungen. Namen stehen deshalb nur klein über den beiden Nummern, oben im Startbereich und unten im Kontaktbereich (Wunsch von Leon, 25.12.2026).
 - Kein Angebotsformular nötig, Preise klären sie direkt mit dem Kunden
-- Hintergrund: Das Google-Profil wird oft aufgerufen, aber ohne Website melden sich wenige. Empfehlungen kommen von Banken und Immobilienbewertern.
+- Hintergrund: Das Google-Profil wird oft aufgerufen, aber ohne Website melden sich wenige.
 - Sie sind Kleinunternehmer (relevant fürs Impressum)
 
 ## Was Leon dazu gesagt hat (21.12.2026)
@@ -41,7 +41,6 @@ Das Repo ist öffentlich, deshalb stehen Preise und interne Absprachen nicht hie
 ## Bitte von Jonas bestätigen lassen
 
 - Raumnamen und Texte zur Scheune (Gewölbekeller, Dachboden, Tenne, Futtergang) sind aus den Fotos abgeleitet
-- „Empfohlen von Banken und Immobiliengutachtern“ (Name der Bank bewusst weggelassen)
 - „Hinter I&B stehen zwei Leute aus der Region“
 - „Wenn ein Angehöriger verstorben ist, nehmen wir uns Zeit für die Absprache. Was Sie behalten möchten, legen wir zur Seite.“
 - Einsatzgebiet Kusel, Kaiserslautern, St. Wendel, Homburg, Saarbrücken (vom Flyer)
