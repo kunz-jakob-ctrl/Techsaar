@@ -1,22 +1,24 @@
 /* ==========================================================================
    I&B Räumungsservice GbR · Demo-Website
    Idee „leer und sauber“. Viel Weißraum, große echte Fotos, eine ruhige
-   Serifenschrift wie in einem guten Exposé. Das Blau aus dem Logo ist der
-   einzige Akzent. Handgeschriebenes CSS, kein Framework.
+   Serifenschrift wie in einem guten Exposé. Das Blau aus dem Logo trägt die
+   Seite, dazu ein warmes Papierweiß. Handgeschriebenes CSS, kein Framework.
    ========================================================================== */
 
 :root {
-  --paper:     #F7F6F2;
-  --stone:     #ECEAE3;
-  --ink:       #14202E;
+  --paper:     #FBF7EF;   /* warmes Papierweiß */
+  --tint:      #DFE9F5;   /* helles Logo-Blau */
+  --ink:       #15294A;
   --ink-2:     #3A4452;
-  --muted:     #687080;
-  --line:      rgba(20, 32, 46, .13);
+  --muted:     #5B6576;
+  --line:      rgba(21, 41, 74, .16);
   --blue:      #305C94;   /* Logo */
   --blue-hell: #2070B4;   /* Haus im Logo */
-  --blue-nacht:#8FB2E0;   /* Blau auf dunklem Grund */
-  --navy:      #0F1D31;
-  --navy-line: rgba(255, 255, 255, .14);
+  --blue-nacht:#A9C6EC;   /* Blau auf dunklem Grund */
+  --navy:      #18355E;
+  --navy-line: rgba(255, 255, 255, .18);
+  --auf-blau:  rgba(255, 255, 255, .88);   /* Text auf Logo-Blau */
+  --blau-line: rgba(255, 255, 255, .3);
 
   --wrap: 1240px;
   --pad:  clamp(20px, 4.5vw, 56px);
@@ -53,8 +55,8 @@ ul, ol { padding: 0; list-style: none; }
 .h2 { font-size: clamp(38px, 4.6vw, 66px); line-height: 1.02; letter-spacing: -.022em; }
 
 /* „leer“ als hohle Buchstaben: das Wort ist selbst leer */
-.hohl { font-family: "Newsreader Hohl", var(--serif); font-weight: 400; color: transparent; -webkit-text-stroke: 1.4px var(--blue); }
-@supports not (-webkit-text-stroke: 1px black) { .hohl { color: var(--blue); } }
+.hohl { font-family: "Newsreader Hohl", var(--serif); font-weight: 400; color: transparent; -webkit-text-stroke: 1.4px #fff; }
+@supports not (-webkit-text-stroke: 1px black) { .hohl { color: #fff; } }
 
 /* ---------- Entwurfs-Hinweis ---------- */
 .entwurf {
@@ -64,69 +66,67 @@ ul, ol { padding: 0; list-style: none; }
 .entwurf b { color: #fff; font-weight: 700; font-stretch: 80%; letter-spacing: .14em; text-transform: uppercase; margin-right: 8px; }
 
 /* ---------- Kopf ---------- */
-.kopf { position: sticky; top: 0; z-index: 50; transition: background-color .3s, box-shadow .3s; }
-.kopf.ist-gescrollt {
-  background: rgba(247, 246, 242, .93); box-shadow: 0 1px 0 var(--line);
-  -webkit-backdrop-filter: saturate(1.2) blur(10px); backdrop-filter: saturate(1.2) blur(10px);
-}
+.kopf { position: sticky; top: 0; z-index: 50; background: var(--blue); color: #fff; transition: box-shadow .3s; }
+.kopf.ist-gescrollt { box-shadow: 0 1px 0 rgba(255, 255, 255, .22), 0 8px 24px rgba(21, 41, 74, .12); }
+.kopf :focus-visible, .hero :focus-visible, .kontakt :focus-visible, .fuss :focus-visible { outline-color: #fff; }
 .kopf-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; height: 92px; }
 .marke { display: flex; align-items: center; gap: 16px; text-decoration: none; flex: none; }
-.marke img { height: 58px; width: auto; }
+.marke img { height: 58px; width: auto; filter: brightness(0) invert(1); }
 .marke span {
-  padding-left: 16px; border-left: 1px solid var(--line);
-  font: 750 11.5px/1.35 var(--sans); font-stretch: 72%; letter-spacing: .19em; text-transform: uppercase; color: var(--blue);
+  padding-left: 16px; border-left: 1px solid var(--blau-line);
+  font: 750 11.5px/1.35 var(--sans); font-stretch: 72%; letter-spacing: .19em; text-transform: uppercase; color: #fff;
 }
 .nav { display: flex; align-items: center; gap: clamp(22px, 2.6vw, 38px); margin-left: auto; }
-.nav a { position: relative; padding: 6px 0; font: 500 15px/1 var(--sans); color: var(--ink-2); text-decoration: none; }
+.nav a { position: relative; padding: 6px 0; font: 500 15px/1 var(--sans); color: var(--auf-blau); text-decoration: none; }
 .nav a::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor;
   transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease);
 }
-.nav a:hover { color: var(--ink); }
+.nav a:hover { color: #fff; }
 .nav a:hover::after { transform: scaleX(1); }
 .kopf-zurueck {
   display: inline-flex; align-items: center; height: 46px; padding: 0 18px; flex: none;
-  border: 1px solid var(--ink); color: var(--ink); text-decoration: none; white-space: nowrap;
+  border: 1px solid #fff; color: #fff; text-decoration: none; white-space: nowrap;
   font: 600 15px/1 var(--sans); font-variant-numeric: lining-nums; transition: background-color .25s, color .25s;
 }
-.kopf-zurueck:hover { background: var(--ink); color: #fff; }
+.kopf-zurueck:hover { background: #fff; color: var(--blue); }
 
 /* ---------- Hero ---------- */
-.hero { padding: clamp(24px, 4.5vw, 64px) 0 var(--sec); }
+.hero { padding: clamp(24px, 4.5vw, 64px) 0 clamp(64px, 7.5vw, 112px); background: var(--blue); color: var(--auf-blau); }
 .hero-kopf { margin-bottom: clamp(36px, 4.4vw, 72px); }
-.hero-kopf .label { display: block; margin-bottom: 28px; }
-.hero h1 { max-width: 15em; font-size: clamp(42px, 5.8vw, 88px); line-height: 1.02; }
+.hero-kopf .label { display: block; margin-bottom: 28px; color: var(--auf-blau); }
+.hero h1 { color: #fff; max-width: 15em; font-size: clamp(42px, 5.8vw, 88px); line-height: 1.02; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(36px, 5.5vw, 88px); align-items: start; }
 .hero-text { padding-top: 4px; }
 .hero-lead { max-width: 30em; margin-bottom: 30px; font-size: 18.5px; line-height: 1.62; }
 /* zwei gleichwertige Ansprechpartner, Zeile für Zeile */
 .direkt { max-width: 460px; margin: 0; padding: 0; list-style: none; }
-.direkt li { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 8px; padding: 14px 0; border-top: 1px solid var(--line); }
-.direkt li:last-child { border-bottom: 1px solid var(--line); }
+.direkt li { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 8px; padding: 14px 0; border-top: 1px solid var(--blau-line); }
+.direkt li:last-child { border-bottom: 1px solid var(--blau-line); }
 .direkt-nr {
-  color: var(--ink); text-decoration: none; white-space: nowrap;
+  color: #fff; text-decoration: none; white-space: nowrap;
   font: 400 clamp(26px, 2.3vw, 32px)/1.1 var(--serif); font-variant-numeric: lining-nums; letter-spacing: -.01em;
 }
-.direkt-nr span { display: block; margin-bottom: 6px; color: var(--ink-2); font: 500 15px/1.3 var(--sans); letter-spacing: 0; }
+.direkt-nr span { display: block; margin-bottom: 6px; color: var(--auf-blau); font: 500 15px/1.3 var(--sans); letter-spacing: 0; }
 .direkt-knopf {
   display: grid; place-items: center; width: 48px; height: 48px;
-  color: var(--ink); border: 1px solid var(--ink); transition: background-color .2s, border-color .2s, color .2s;
+  color: #fff; border: 1px solid #fff; transition: background-color .2s, border-color .2s, color .2s;
 }
 .direkt-knopf svg { width: 19px; height: 19px; }
-.direkt-voll { background: var(--blue); border-color: var(--blue); color: #fff; }
-.direkt-knopf:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+.direkt-voll { background: #fff; color: var(--blue); }
+.direkt-knopf:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
 
 .diptychon { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 1.5vw, 20px); align-items: start; }
 .diptychon figure:last-child { margin-top: clamp(32px, 6vw, 96px); }
-.bild { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--stone); }
+.bild { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--navy); }
 .bild img { width: 100%; height: 100%; object-fit: cover; }
 .bildzeile {
   display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
-  margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line);
+  margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--blau-line);
 }
-.bildzeile .label { color: var(--ink); }
-.bildzeile small { font-size: 13.5px; color: var(--muted); }
-.diptychon-text { margin-top: 18px; max-width: 18em; font-size: 14.5px; line-height: 1.5; color: var(--muted); }
+.bildzeile .label { color: #fff; }
+.bildzeile small { font-size: 13.5px; color: var(--auf-blau); }
+.diptychon-text { margin-top: 18px; max-width: 18em; font-size: 14.5px; line-height: 1.5; color: var(--auf-blau); }
 
 /* ---------- Abschnitte ---------- */
 .sec { padding: var(--sec) 0; }
@@ -138,7 +138,6 @@ ul, ol { padding: 0; list-style: none; }
 .kopfzeile .label { color: var(--ink); }
 
 /* ---------- Vorher / Nachher ---------- */
-.arbeiten { padding-top: 0; }
 .arbeiten-kopf {
   display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px; align-items: end;
   margin-bottom: clamp(48px, 6.5vw, 88px);
@@ -154,7 +153,7 @@ ul, ol { padding: 0; list-style: none; }
 /* Regler */
 .vn {
   --pos: 50%;
-  position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--stone);
+  position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--tint);
   cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
 }
 .vn img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
@@ -191,14 +190,14 @@ ul, ol { padding: 0; list-style: none; }
 .liste p { font-size: 16px; line-height: 1.55; color: var(--muted); }
 
 /* ---------- Über uns ---------- */
-.ueber { background: var(--stone); }
+.ueber { background: var(--tint); }
 .ueber-text {
   max-width: 23em; font: 400 clamp(28px, 3.4vw, 48px)/1.2 var(--serif); font-optical-sizing: auto;
   letter-spacing: -.014em; color: var(--ink);
 }
 .ueber-text em { font-style: normal; color: var(--blue); }
 .fakten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 60px); margin-top: clamp(60px, 8vw, 116px); }
-.fakten div { padding-top: 18px; border-top: 1px solid rgba(20, 32, 46, .28); }
+.fakten div { padding-top: 18px; border-top: 1px solid rgba(21, 41, 74, .32); }
 .fakten dt { font: 700 12.5px/1.3 var(--sans); font-stretch: 75%; letter-spacing: .17em; text-transform: uppercase; color: var(--ink); }
 .fakten dd { margin-top: 12px; font-size: 16.5px; line-height: 1.58; }
 
@@ -233,10 +232,10 @@ ul, ol { padding: 0; list-style: none; }
 .nummer-links a:hover, .mail-link:hover { border-color: #fff; }
 .nummer-links svg, .mail-link svg { width: 17px; height: 17px; color: var(--blue-nacht); }
 .mail { margin-top: 30px; }
-.mail .label { display: block; margin-bottom: 12px; color: rgba(255, 255, 255, .55); }
+.mail .label { display: block; margin-bottom: 12px; color: rgba(255, 255, 255, .72); }
 
 /* ---------- Fuß ---------- */
-.fuss { background: var(--navy); color: rgba(255, 255, 255, .6); font-size: 14.5px; }
+.fuss { background: var(--navy); color: rgba(255, 255, 255, .72); font-size: 14.5px; }
 .fuss-inner {
   display: flex; align-items: center; justify-content: space-between; gap: 28px 40px; flex-wrap: wrap;
   padding: 40px 0 48px; border-top: 1px solid var(--navy-line);
@@ -254,7 +253,7 @@ ul, ol { padding: 0; list-style: none; }
 
   /* „leer“ wird beim Laden leer */
   .hohl { animation: leeren 1.4s ease .9s both; }
-  @keyframes leeren { from { color: var(--blue); } to { color: transparent; } }
+  @keyframes leeren { from { color: #fff; } to { color: transparent; } }
 
   /* das Nachher-Bild wird von links nach rechts freigeräumt */
   .wisch img { animation: wisch 1.5s var(--ease) .6s both; }
@@ -279,7 +278,7 @@ ul, ol { padding: 0; list-style: none; }
 /* auf schmalen Geräten bleibt nur der Weg zum Kontakt */
 @media (max-width: 800px) {
   .nav a:not(:last-child) { display: none; }
-  .nav a { padding: 15px 0; font-size: 16px; font-weight: 600; color: var(--ink); }
+  .nav a { padding: 15px 0; font-size: 16px; font-weight: 600; color: #fff; }
   .nav a::after { bottom: 9px; transform: none; }
 }
 @media (max-width: 900px) {

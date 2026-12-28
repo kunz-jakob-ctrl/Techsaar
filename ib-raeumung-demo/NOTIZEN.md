@@ -23,6 +23,12 @@ Das Repo ist öffentlich, deshalb stehen Preise und interne Absprachen nicht hie
   Raum-Reiter, Karte, Anfrageformular und die mobile Aktionsleiste.
 - Texte sollen nicht nach KI klingen. Deshalb ganze, natürliche Sätze und schlichte Überschriften statt knapper Slogans.
 
+## Rückmeldung von Jonas (26.12.2026)
+
+- Gefällt, die Bilder passen. Es war ihnen etwas zu schlicht, und das Weiß wirkte kalt.
+- Mehr Logo-Blau gewünscht. Deshalb ist der Startbereich jetzt blau, „Über uns“ hellblau, der Kontakt
+  dunkelblau und das Weiß wärmer. Der Aufbau ist gleich geblieben.
+
 ## Logo
 
 - Kam als `I&B.pdf` (darin nur ein Rasterbild 1563 px). Daraus mit Potrace nachgezeichnet:
